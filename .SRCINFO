@@ -1,0 +1,18 @@
+pkgbase = cros-gestures-linux
+	pkgdesc = ChromiumOS gestures daemon for Linux
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://github.com/neo-lacros/cros-gestures-linux
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = clang
+	makedepends = git
+	makedepends = make
+	depends = gcc-libs
+	depends = glibc
+	source = LICENSE
+	source = cros-gestures-linux::git+https://github.com/neo-lacros/cros-gestures-linux.git#tag=v${pkgver}
+	sha256sums = d20e000b94db73939f262badd4994a6451c7f61ddd192e13c90f48399af2c9c6
+	sha256sums = SKIP
+
+pkgname = cros-gestures-linux
