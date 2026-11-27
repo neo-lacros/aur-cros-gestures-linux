@@ -11,7 +11,7 @@ pkgbase = cros-gestures-linux
 	depends = gcc-libs
 	depends = glibc
 	source = LICENSE
-	source = cros-gestures-linux::git+https://github.com/neo-lacros/cros-gestures-linux.git#tag=v${pkgver}
+	source = cros-gestures-linux::git+https://github.com/neo-lacros/cros-gestures-linux.git#tag=v0.0.1
 	sha256sums = d20e000b94db73939f262badd4994a6451c7f61ddd192e13c90f48399af2c9c6
 	sha256sums = SKIP
 

@@ -11,7 +11,7 @@ depends=('gcc-libs' 'glibc')
 makedepends=('clang' 'git' 'make')
 source=(
   'LICENSE'
-  'cros-gestures-linux::git+https://github.com/neo-lacros/cros-gestures-linux.git#tag=v${pkgver}'
+  "cros-gestures-linux::git+https://github.com/neo-lacros/cros-gestures-linux.git#tag=v${pkgver}"
 )
 sha256sums=('d20e000b94db73939f262badd4994a6451c7f61ddd192e13c90f48399af2c9c6'
             'SKIP')
