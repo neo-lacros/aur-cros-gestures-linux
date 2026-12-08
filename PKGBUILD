@@ -7,7 +7,7 @@ pkgdesc='ChromiumOS gestures daemon for Linux'
 arch=('x86_64')
 url='https://github.com/neo-lacros/cros-gestures-linux'
 license=('BSD-3-Clause')
-depends=('gcc-libs' 'glibc')
+depends=('cros-gestures' 'cros-libevdev' 'gcc-libs' 'glibc')
 makedepends=('clang' 'git' 'make')
 source=(
   'LICENSE'
